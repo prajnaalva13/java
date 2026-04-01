@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VTU Student Course Registration</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1>VTU Student Course Registration System (2022 Scheme)</h1>
+
+<div class="card">
+    <h2>Student Details</h2>
+    <div class="grid">
+        <div>
+            <label>Name</label>
+            <input type="text" id="name">
+        </div>
+        <div>
+            <label>USN</label>
+            <input type="text" id="usn">
+        </div>
+        <div>
+            <label>Branch</label>
+            <input type="text" id="branch" value="CSD" readonly>
+        </div>
+        <div>
+            <label>Semester</label>
+            <select id="semester">
+                <option value="">-- Select Semester --</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h2>Available Courses</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Select</th>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Type</th>
+            <th>Credits</th>
+        </tr>
+        </thead>
+        <tbody id="courseTableBody"></tbody>
+    </table>
+    <button class="btn" onclick="registerCourses()">Register Courses</button>
+    <div id="summary"></div>
+    <div id="serverStatus" class="note"></div>
+</div>
+
+<script src="/js/vtu2022.js"></script>
+<script src="/js/script.js"></script>
+</body>
+</html>
+

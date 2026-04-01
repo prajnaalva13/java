@@ -1,0 +1,3 @@
+com\vtu\studentcoursereg\config\MongoConfig.class
+com\vtu\studentcoursereg\controller\RegistrationController.class
+com\vtu\studentcoursereg\Application.class
